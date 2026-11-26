@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediConnect | Family Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">✚</span>
+            <span>MediConnect</span>
+        </div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <button class="nav-link active" data-page="dashboard">
+                🏠 Dashboard
+            </button>
+
+            <button class="nav-link" data-page="family">
+                👨‍👩‍👧 Family
+            </button>
+
+            <button class="nav-link" data-page="records">
+                📁 Medical Records
+            </button>
+
+            <button class="nav-link" data-page="appointments">
+                🩺 Appointments
+            </button>
+
+            <button class="nav-link" data-page="medicines">
+                💊 Medicines
+            </button>
+
+            <button class="nav-link" data-page="alerts">
+                🔔 Health Alerts
+            </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">YS</div>
+                <div>
+                    <strong>Yathika</strong>
+                    <small>Family Admin</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h2 id="pageTitle">Dashboard</h2>
+                <p>Welcome back! Here's your family health overview.</p>
+            </div>
+
+            <div class="top-actions">
+                <button class="notification-btn" onclick="showPage('alerts')">
+                    🔔 <span class="notification-dot"></span>
+                </button>
+                <div class="avatar">YS</div>
+            </div>
+        </header>
+
+        <!-- Dashboard page -->
+        <section class="page active" id="dashboard">
+
+            <div class="welcome-card">
+                <div>
+                    <h1>Your family's health,<br>all in one place.</h1>
+                    <p>Stay connected. Stay healthy. Stay informed.</p>
+                    <button class="primary-btn" onclick="showPage('family')">
+                        View Family →
+                    </button>
+                </div>
+                <div class="welcome-icon">💙</div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span>👨‍👩‍👧</span>
+                    <p>Family Members</p>
+                    <h2>4</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>📁</span>
+                    <p>Medical Reports</p>
+                    <h2>12</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>🩺</span>
+                    <p>Appointments</p>
+                    <h2>2</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>🔔</span>
+                    <p>Health Alerts</p>
+                    <h2>3</h2>
+                </div>
+            </div>
+
+            <div class="content-grid">
+
+                <div class="card">
+                    <div class="card-heading">
+                        <h3>Family Members</h3>
+                        <button class="text-btn" onclick="showPage('family')">
+                            View all
+                        </button>
+                    </div>
+
+                    <div class="family-list">
+                        <div class="family-item">
+                            <div class="member-avatar blue">YS</div>
+                            <div class="member-info">
+                                <strong>Yathika</strong>
+                                <small>You · Family Admin</small>
+                            </div>
+                            <span class="status healthy">Healthy</span>
+                        </div>
+
+                        <div class="family-item">
+                            <div class="member-avatar pink">M</div>
+                            <div class="member-info">
+                                <strong>Mother</strong>
+                                <small>Family Member</small>
+                            </div>
+                            <span class="status healthy">Healthy</span>
+                        </div>
+
+                        <div class="family-item">
+                            <div class="member-avatar green">F</div>
+                            <div class="member-info">
+                                <strong>Father</strong>
+                                <small>Family Member</small>
+                            </div>
+                            <span class="status attention">Attention</span>
+                        </div>
+
+                        <div class="family-item">
+                            <div class="member-avatar purple">B</div>
+                            <div class="member-info">
+                                <strong>Brother</strong>
+                                <small>Family Member</small>
+                            </div>
+                            <span class="status healthy">Healthy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-heading">
+                        <h3>Health Alerts</h3>
+                        <button class="text-btn" onclick="showPage('alerts')">
+                            View all
+                        </button>
+                    </div>
+
+                    <div class="alert-item warning">
+                        <span>💊</span>
+                        <div>
+                            <strong>Medicine reminder</strong>
+                            <p>Father's medicine is unconfirmed.</p>
+                        </div>
+                    </div>
+
+                    <div class="alert-item danger">
+                        <span>📅</span>
+                        <div>
+                            <strong>Checkup overdue</strong>
+                            <p>Father's checkup needs attention.</p>
+                        </div>
+                    </div>
+
+                    <div class="alert-item info">
+                        <span>📄</span>
+                        <div>
+                            <strong>New medical report</strong>
+                            <p>Mother uploaded a lab report.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="card">
+                <div class="card-heading">
+                    <h3>Upcoming Appointments</h3>
+                    <button class="text-btn" onclick="showPage('appointments')">
+                        View all
+                    </button>
+                </div>
+
+                <div class="appointment">
+                    <div class="date-box">
+                        <strong>28</strong>
+                        <small>NOV</small>
+                    </div>
+                    <div class="appointment-info">
+                        <strong>Dr. Priya Sharma</strong>
+                        <p>General Physician · Mother</p>
+                        <small>10:30 AM</small>
+                    </div>
+                    <span class="status upcoming">Upcoming</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Family page -->
+        <section class="page" id="family">
+            <div class="section-header">
+                <div>
+                    <h2>My Family</h2>
+                    <p>Manage your connected family members.</p>
+                </div>
+                <button class="primary-btn" onclick="addFamilyMember()">
+                    + Add Member
+                </button>
+            </div>
+
+            <div class="family-cards" id="familyCards">
+                <!-- JavaScript adds family cards here -->
+            </div>
+        </section>
+
+        <!-- Medical records page -->
+        <section class="page" id="records">
+            <div class="section-header">
+                <div>
+                    <h2>Medical Records</h2>
+                    <p>Access your family's medical reports.</p>
+                </div>
+                <button class="primary-btn" onclick="uploadReport()">
+                    + Upload Report
+                </button>
+            </div>
+
+            <div class="card">
+                <input type="text" id="recordSearch"
+                    placeholder="Search reports..."
+                    oninput="filterRecords()">
+
+                <div class="record-list" id="recordList">
+                    <!-- JavaScript adds records here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointments page -->
+        <section class="page" id="appointments">
+            <div class="section-header">
+                <div>
+                    <h2>Appointments</h2>
+                    <p>Manage your family's doctor appointments.</p>
+                </div>
+                <button class="primary-btn" onclick="bookAppointment()">
+                    + Book Appointment
+                </button>
+            </div>
+
+            <div class="card" id="appointmentList">
+                <!-- JavaScript adds appointments here -->
+            </div>
+        </section>
+
+        <!-- Medicines page -->
+        <section class="page" id="medicines">
+            <div class="section-header">
+                <div>
+                    <h2>Medicine Tracker</h2>
+                    <p>Track medicine schedules and confirmations.</p>
+                </div>
+                <button class="primary-btn" onclick="addMedicine()">
+                    + Add Medicine
+                </button>
+            </div>
+
+            <div class="card" id="medicineList">
+                <!-- JavaScript adds medicines here -->
+            </div>
+        </section>
+
+        <!-- Alerts page -->
+        <section class="page" id="alerts">
+            <div class="section-header">
+                <div>
+                    <h2>Health Alerts</h2>
+                    <p>Family reminders and health updates.</p>
+                </div>
+                <button class="secondary-btn" onclick="markAllRead()">
+                    Mark all read
+                </button>
+            </div>
+
+            <div class="card" id="alertList">
+                <!-- JavaScript adds alerts here -->
+            </div>
+        </section>
+
+        <footer>
+            MediConnect © 2026 · Family Connected Healthcare
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
